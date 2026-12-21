@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local app state and secrets
+shopping_team/*.db
+__pycache__/
+*.pyc
+.env*
+node_modules/
+dist/
